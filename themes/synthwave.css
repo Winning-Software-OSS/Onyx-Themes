@@ -1,0 +1,26 @@
+/* Onyx Theme — "Synthwave"
+   High-contrast neon on near-black (magenta/cyan). A deliberately loud theme
+   for testing accent/gradient saturation and the animated button pan.
+   Copy the whole block into your theme.css to try it. */
+:root {
+  --color-editor-bg: #1a1026;
+  --color-sidebar-bg: #160d20;
+  --color-activitybar-bg: #110a18;
+  --color-panel-bg: #241533;
+  --color-tab-bg: #241533;
+  --color-tab-active-bg: #1a1026;
+  --color-border-color: #3a2352;
+  --color-text-primary: #f8e7ff;
+  --color-text-secondary: #c9a9e0;
+  --color-text-muted: #8a6ba3;
+  --color-accent: #ff5fd2;
+  --color-accent-hover: #ff7fdc;
+  --color-success: #3cf5c5;
+  --color-success-hover: #5ff8d2;
+  --color-danger: #ff4d6d;
+  --color-warning: #ffd166;
+
+  /* Mirrored (A→B→A) so the primary-button pan loops seamlessly. */
+  --color-accent-gradient: linear-gradient(90deg, #ff5fd2 0%, #4de8ff 50%, #ff5fd2 100%);
+  --color-accent-gradient-hover: linear-gradient(90deg, #ff7fdc 0%, #6fefff 50%, #ff7fdc 100%);
+}

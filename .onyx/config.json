@@ -1,0 +1,18 @@
+{
+  "search": {
+    "exclude": [
+      "dist",
+      "build",
+      ".next",
+      "coverage",
+      ".cache",
+      "out"
+    ]
+  },
+  "tasks": {
+    "taskPrefix": "TASK"
+  },
+  "router": {
+    "toolPermissionMode": "always-ask"
+  }
+}
