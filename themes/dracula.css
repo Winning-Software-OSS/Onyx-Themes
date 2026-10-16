@@ -1,0 +1,21 @@
+/* Onyx Theme: "Dracula" */
+:root {
+  --color-editor-bg: #282a36;
+  --color-sidebar-bg: #21222c;
+  --color-activitybar-bg: #1b1c24;
+  --color-panel-bg: #343746;
+  --color-tab-bg: #343746;
+  --color-tab-active-bg: #282a36;
+  --color-border-color: #44475a;
+  --color-text-primary: #f8f8f2;
+  --color-text-secondary: #bdc1d0;
+  --color-text-muted: #6272a4;
+  --color-accent: #bd93f9;
+  --color-accent-hover: #cbb2ff;
+  --color-success: #50fa7b;
+  --color-success-hover: #7bfc9a;
+  --color-danger: #ff5555;
+  --color-warning: #f1fa8c;
+  --color-accent-gradient: linear-gradient(90deg, #ff79c6 0%, #bd93f9 50%, #ff79c6 100%);
+  --color-accent-gradient-hover: linear-gradient(90deg, #ff92d0 0%, #cbb2ff 50%, #ff92d0 100%);
+}

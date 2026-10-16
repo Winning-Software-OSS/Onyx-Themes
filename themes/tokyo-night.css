@@ -1,0 +1,21 @@
+/* Onyx Theme: "Tokyo Night" */
+:root {
+  --color-editor-bg: #1a1b26;
+  --color-sidebar-bg: #16161e;
+  --color-activitybar-bg: #131217;
+  --color-panel-bg: #24283b;
+  --color-tab-bg: #24283b;
+  --color-tab-active-bg: #1a1b26;
+  --color-border-color: #3b4261;
+  --color-text-primary: #c0caf5;
+  --color-text-secondary: #9aa5ce;
+  --color-text-muted: #565f89;
+  --color-accent: #7aa2f7;
+  --color-accent-hover: #89b4fa;
+  --color-success: #9ece6a;
+  --color-success-hover: #b0d97c;
+  --color-danger: #f7768e;
+  --color-warning: #e0af68;
+  --color-accent-gradient: linear-gradient(90deg, #7aa2f7 0%, #bb9af7 50%, #7aa2f7 100%);
+  --color-accent-gradient-hover: linear-gradient(90deg, #89b4fa 0%, #c8a8ff 50%, #89b4fa 100%);
+}

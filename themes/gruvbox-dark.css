@@ -1,0 +1,21 @@
+/* Onyx Theme: "Gruvbox Dark" */
+:root {
+  --color-editor-bg: #282828;
+  --color-sidebar-bg: #32302f;
+  --color-activitybar-bg: #1d2021;
+  --color-panel-bg: #3c3836;
+  --color-tab-bg: #3c3836;
+  --color-tab-active-bg: #282828;
+  --color-border-color: #504945;
+  --color-text-primary: #ebdbb2;
+  --color-text-secondary: #bdae93;
+  --color-text-muted: #928374;
+  --color-accent: #fe8019;
+  --color-accent-hover: #ff9a3d;
+  --color-success: #b8bb26;
+  --color-success-hover: #cccf4d;
+  --color-danger: #fb4934;
+  --color-warning: #fabd2f;
+  --color-accent-gradient: linear-gradient(90deg, #fe8019 0%, #fabd2f 50%, #fe8019 100%);
+  --color-accent-gradient-hover: linear-gradient(90deg, #ff9a3d 0%, #ffcb52 50%, #ff9a3d 100%);
+}

@@ -1,0 +1,21 @@
+/* Onyx Theme: "Catppuccin Mocha" */
+:root {
+  --color-editor-bg: #1e1e2e;
+  --color-sidebar-bg: #181825;
+  --color-activitybar-bg: #11111b;
+  --color-panel-bg: #313244;
+  --color-tab-bg: #313244;
+  --color-tab-active-bg: #1e1e2e;
+  --color-border-color: #45475a;
+  --color-text-primary: #cdd6f4;
+  --color-text-secondary: #a6adc8;
+  --color-text-muted: #6c7086;
+  --color-accent: #cba6f7;
+  --color-accent-hover: #d8b7ff;
+  --color-success: #a6e3a1;
+  --color-success-hover: #b9efb4;
+  --color-danger: #f38ba8;
+  --color-warning: #f9e2af;
+  --color-accent-gradient: linear-gradient(90deg, #cba6f7 0%, #89b4fa 50%, #cba6f7 100%);
+  --color-accent-gradient-hover: linear-gradient(90deg, #d8b7ff 0%, #97b8fc 50%, #d8b7ff 100%);
+}
