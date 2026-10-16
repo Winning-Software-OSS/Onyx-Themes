@@ -1,6 +1,4 @@
-/* Onyx Theme — "Forest"
-   Earthy, muted greens and warm neutrals on a dark olive base.
-   Copy the whole block into your theme.css to try it. */
+/* Onyx Theme — "Forest" */
 :root {
   --color-editor-bg: #1c211b;
   --color-sidebar-bg: #191e18;
@@ -18,8 +16,6 @@
   --color-success-hover: #96d0a4;
   --color-danger: #e67e80;
   --color-warning: #dbbc7f;
-
-  /* Mirrored (A→B→A) so the primary-button pan loops seamlessly. */
   --color-accent-gradient: linear-gradient(90deg, #7a9e5e 0%, #a7c080 50%, #7a9e5e 100%);
   --color-accent-gradient-hover: linear-gradient(90deg, #8bb06c 0%, #bace95 50%, #8bb06c 100%);
 }

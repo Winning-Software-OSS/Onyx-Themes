@@ -1,6 +1,4 @@
-/* Onyx Theme — "Nord"
-   Cool, muted arctic palette (blues/teals on slate).
-   Copy the whole block into your theme.css to try it. */
+/* Onyx Theme — "Nord" */
 :root {
   --color-editor-bg: #2e3440;
   --color-sidebar-bg: #2b303b;
@@ -18,8 +16,6 @@
   --color-success-hover: #b5cda0;
   --color-danger: #bf616a;
   --color-warning: #ebcb8b;
-
-  /* Mirrored (A→B→A) so the primary-button pan loops seamlessly. */
   --color-accent-gradient: linear-gradient(90deg, #5e81ac 0%, #88c0d0 50%, #5e81ac 100%);
   --color-accent-gradient-hover: linear-gradient(90deg, #6b90bd 0%, #99cddc 50%, #6b90bd 100%);
 }

@@ -1,0 +1,21 @@
+/* Onyx Theme - GitHub Dark */
+:root {
+  --color-editor-bg: #0d1117;
+  --color-sidebar-bg: #161b22;
+  --color-activitybar-bg: #161b22;
+  --color-panel-bg: #161b22;
+  --color-tab-bg: #161b22;
+  --color-tab-active-bg: #0d1117;
+  --color-border-color: #30363d;
+  --color-text-primary: #e6edf3;
+  --color-text-secondary: #7d8590;
+  --color-text-muted: #484f58;
+  --color-accent: #58a6ff;
+  --color-accent-hover: #79c0ff;
+  --color-success: #3fb950;
+  --color-success-hover: #56d364;
+  --color-danger: #f85149;
+  --color-warning: #d29922;
+  --color-accent-gradient: linear-gradient(90deg, #58a6ff 0%, #388bfd 50%, #58a6ff 100%);
+  --color-accent-gradient-hover: linear-gradient(90deg, #79c0ff 0%, #58a6ff 50%, #79c0ff 100%);
+}
